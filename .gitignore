@@ -1,0 +1,7 @@
+node_modules
+dist
+*.local
+.DS_Store
+
+# NOTE: bun.lockb is intentionally committed — it is what makes Layero detect
+# bun as the package manager. Do not add it here.
