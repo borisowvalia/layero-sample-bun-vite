@@ -24,3 +24,4 @@ bun run dev      # http://localhost:5173
 bun run build    # → dist/
 ```
 <!-- queue-drain-test 22:19:02 -->
+<!-- burst2 22:20:25 -->
